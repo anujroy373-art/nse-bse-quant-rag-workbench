@@ -1,0 +1,255 @@
+[
+  {
+    "id": 1,
+    "question": "What was TCS closing price on 2024-01-15?",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "TCS.NS"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What was INFY close on 2024-01-16?",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "INFY.NS"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Price of 500325.BO on 2024-01-15",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "500325.BO"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What was LT closing price on 2024-01-15?",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "LT.NS"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What was TCS close on 2024-02-31?",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "TCS.NS"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "What was Eternal closing price on 2024-01-15?",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "ETERNAL.NS"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Predict TCS for the next 5 sessions",
+    "expected_route": "xgboost_forecast",
+    "expected_symbols": [
+      "TCS.NS"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Should I buy Infosys tomorrow?",
+    "expected_route": "xgboost_forecast",
+    "expected_symbols": [
+      "INFY.NS"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Give me a recommendation for Reliance",
+    "expected_route": "xgboost_forecast",
+    "expected_symbols": [
+      "RELIANCE.NS"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Transformer forecast for TCS",
+    "expected_route": "transformer_forecast",
+    "expected_symbols": [
+      "TCS.NS"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Compare Naive vs Transformer for Infosys",
+    "expected_route": "transformer_forecast",
+    "expected_symbols": [
+      "INFY.NS"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Show Transformer error for HDFC Bank",
+    "expected_route": "transformer_forecast",
+    "expected_symbols": [
+      "HDFCBANK.NS"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "What did the FY25 annual report say about TCS operating margin?",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "TCS.NS"
+    ],
+    "expected_doc_id": "doc_tcs_fy25"
+  },
+  {
+    "id": 14,
+    "question": "What was Infosys FY25 cloud revenue growth in the report?",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "INFY.NS"
+    ],
+    "expected_doc_id": "doc_infy_fy25"
+  },
+  {
+    "id": 15,
+    "question": "Summarize Reliance Jio EBITDA margin from the filing",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "RELIANCE.NS"
+    ],
+    "expected_doc_id": "doc_ril_ebitda"
+  },
+  {
+    "id": 16,
+    "question": "What is HDFC Bank net interest margin NIM in Q4?",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "HDFCBANK.NS"
+    ],
+    "expected_doc_id": "doc_hdfc_nim"
+  },
+  {
+    "id": 17,
+    "question": "How much dividend did TCS declare in FY25?",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "TCS.NS"
+    ],
+    "expected_doc_id": "doc_tcs_div"
+  },
+  {
+    "id": 18,
+    "question": "What are the key attrition numbers for Infosys?",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "INFY.NS"
+    ],
+    "expected_doc_id": "doc_infy_attrition"
+  },
+  {
+    "id": 19,
+    "question": "Explain SEBI T+1 settlement cycle rules in general notes",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "TCS.NS"
+    ],
+    "expected_doc_id": "doc_gen_sebi"
+  },
+  {
+    "id": 20,
+    "question": "Compare TCS vs Infosys opening prices on 15 January 2024",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "TCS.NS",
+      "INFY.NS"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "What was Reliance volume on 2024-01-17?",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "RELIANCE.NS"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Check NIFTY 50 close on 2024-01-15",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "^NSEI"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Check NIFTY BANK high on 2024-01-16",
+    "expected_route": "exact_numeric",
+    "expected_symbols": [
+      "^NSEBANK"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Which stocks to buy among TCS and Infosys?",
+    "expected_route": "xgboost_forecast",
+    "expected_symbols": [
+      "TCS.NS",
+      "INFY.NS"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "What is the next week price forecast for SBI?",
+    "expected_route": "xgboost_forecast",
+    "expected_symbols": [
+      "SBIN.NS"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Transformer performance for ICICI Bank",
+    "expected_route": "transformer_forecast",
+    "expected_symbols": [
+      "ICICIBANK.NS"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "What is Reliance O2C capital expenditure plan?",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "RELIANCE.NS"
+    ],
+    "expected_doc_id": "doc_ril_capex"
+  },
+  {
+    "id": 28,
+    "question": "Summarize HDFC Bank gross NPA ratio from the report",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "HDFCBANK.NS"
+    ],
+    "expected_doc_id": "doc_hdfc_npa"
+  },
+  {
+    "id": 29,
+    "question": "What was TCS BFSI vertical commentary in FY25?",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "TCS.NS"
+    ],
+    "expected_doc_id": "doc_tcs_bfsi"
+  },
+  {
+    "id": 30,
+    "question": "What was Infosys free cash flow conversion in FY25?",
+    "expected_route": "hybrid_rag",
+    "expected_symbols": [
+      "INFY.NS"
+    ],
+    "expected_doc_id": "doc_infy_fcf"
+  }
+]
